@@ -1,0 +1,7 @@
+//1. 启动WPS并新建Word文档（默认路径）
+RunApp """C:\Program Files (x86)\Kingsoft\WPS Office\ksolaunch.exe"" -wps -w -newdoc"
+//若修改过安装路径需调整  RunApp """C:\Program Files (x86)\Kingsoft\WPS Office\12.1.0.26375\office6\wps.exe"" -wps -w -newdoc"
+//2. 等待WPS启动（根据电脑性能调整延迟时间）
+Delay 8000
+//3. 启动WPS并新建Excel表格（因wps集成后用上面方法有bug重复开word或者没有反应）
+RunApp "C:\Program Files (x86)\Kingsoft\WPS Office\12.1.0.26375\office6\et.exe"
